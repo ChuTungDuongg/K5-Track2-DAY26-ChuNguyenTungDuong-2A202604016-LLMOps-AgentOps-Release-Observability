@@ -1,0 +1,15 @@
+name: cp4-paused
+timestamp: 2026-12-12T15:44:27+07:00
+command: python src/run.py release --candidate release/bundles/v2.yaml --judge-timeout 0.3
+exit_code: 0
+elapsed_seconds: 8.097
+
+baseline : n=20 (chấm 14, coverage 70.0%) | score 69.0% [cat 85.7%, pri 64.3%, esc 57.1%] | json_valid 95.0% | tool_err 0.0% | p95 1062 ms | cost/item $0.000064
+candidate: n=20 (chấm 14, coverage 70.0%) | score 92.9% [cat 92.9%, pri 100.0%, esc 85.7%] | json_valid 95.0% | tool_err 0.0% | p95 1130 ms | cost/item $0.000090
+
+GATE (gate-v1): INCONCLUSIVE
+  - baseline: judge_coverage=0.7 < min_judge_coverage=0.9.
+  - candidate: judge_coverage=0.7 < min_judge_coverage=0.9.
+
+=> PAUSED | release rel-b5c51aadac | candidate v2 | production hiện tại: v1
+   evidence: {'baseline': 'submission/reports/rel-b5c51aadac-baseline.json', 'candidate': 'submission/reports/rel-b5c51aadac-candidate.json', 'gate': 'submission/reports/rel-b5c51aadac-gate.json'}

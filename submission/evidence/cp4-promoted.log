@@ -1,0 +1,18 @@
+name: cp4-promoted
+timestamp: 2026-12-12T15:44:36+07:00
+command: python src/run.py release --candidate release/bundles/v2.yaml
+exit_code: 0
+elapsed_seconds: 8.052
+
+baseline : n=20 (chấm 20, coverage 100.0%) | score 65.0% [cat 85.0%, pri 60.0%, esc 50.0%] | json_valid 95.0% | tool_err 0.0% | p95 1062 ms | cost/item $0.000064
+candidate: n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 90.0%, pri 90.0%, esc 85.0%] | json_valid 95.0% | tool_err 0.0% | p95 1130 ms | cost/item $0.000090
+
+GATE (gate-v1): PASS
+  [OK ] json_valid_rate          0.9500 >= 0.95
+  [OK ] tool_error_rate          0.0000 <= 0.05
+  [OK ] score_drop              -0.2333 <= 0.02
+  [OK ] p95_latency_ratio        1.0640 <= 1.3
+  [OK ] cost_ratio               1.4063 <= 2.0
+
+=> PROMOTED | release rel-39bbd26549 | candidate v2 | production hiện tại: v2
+   evidence: {'baseline': 'submission/reports/rel-39bbd26549-baseline.json', 'candidate': 'submission/reports/rel-39bbd26549-candidate.json', 'gate': 'submission/reports/rel-39bbd26549-gate.json'}
