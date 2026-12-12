@@ -1,0 +1,14 @@
+name: cp3-temp-gate
+timestamp: 2026-12-12T15:44:00+07:00
+command: python src/run.py gate --baseline submission/reports/eval-v1-baseline.json --candidate submission/reports/eval-v1-temp.json --out submission/reports/gate-temp.json
+exit_code: 1
+elapsed_seconds: 0.232
+
+
+GATE (gate-v1): FAIL
+  [OK ] json_valid_rate          0.9500 >= 0.95
+  [OK ] tool_error_rate          0.0000 <= 0.05
+  [X  ] score_drop               0.1167 <= 0.02
+  [OK ] p95_latency_ratio        1.0000 <= 1.3
+  [OK ] cost_ratio               1.0000 <= 2.0
+  - score_drop: 0.11666700000000008 không đạt <= 0.02.
