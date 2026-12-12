@@ -1,0 +1,13 @@
+name: bonus-drift
+timestamp: 2026-12-12T15:46:22+07:00
+command: python src/run.py drift
+exit_code: 0
+elapsed_seconds: 0.316
+
+category      của bạn   cao điểm
+  giao_tre       30.0%    57.5%
+  hang_hong      20.0%     5.0%
+  sai_dia_chi    20.0%    17.5%
+  hoan_tien      25.0%    10.0%
+  khac            5.0%    10.0%
+PSI = 0.5623 -> drift
