@@ -1,0 +1,174 @@
+{
+  "checked_at": "2026-12-12T08:49:08.189796+00:00",
+  "checks": [
+    {
+      "case": "baseline-T006",
+      "ticket_id": "T006",
+      "trace_id": "f6703b53948efaa45cb63c7bf205c35f",
+      "expected_version": "v1-417e8368",
+      "observations": [
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "v1-417e8368",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": false,
+      "ok": true
+    },
+    {
+      "case": "baseline-T012",
+      "ticket_id": "T012",
+      "trace_id": "69ce7e606732cd850979bcfd4b97a66d",
+      "expected_version": "v1-417e8368",
+      "observations": [
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "v1-417e8368",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": false,
+      "ok": true
+    },
+    {
+      "case": "v2-T006",
+      "ticket_id": "T006",
+      "trace_id": "013f33350485a2e25519b84d89fbf719",
+      "expected_version": "v2-81e51410",
+      "observations": [
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "v2-81e51410",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": false,
+      "ok": true
+    },
+    {
+      "case": "hotfix-T002",
+      "ticket_id": "T002",
+      "trace_id": "174d8fbec2994f39c61937b4edbc481e",
+      "expected_version": "v3-7498379b",
+      "observations": [
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "v3-7498379b",
+          "level": "DEFAULT",
+          "status_message": ""
+        },
+        {
+          "name": "lookup_order",
+          "type": "TOOL",
+          "version": "v3-7498379b",
+          "level": "ERROR",
+          "status_message": "400 Bad Request: missing required parameter 'order_id'"
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": true,
+      "ok": true
+    },
+    {
+      "case": "hotfix-T025",
+      "ticket_id": "T025",
+      "trace_id": "a0d9006ef71aa771603858ca3d4d3f1a",
+      "expected_version": "v3-7498379b",
+      "observations": [
+        {
+          "name": "lookup_order",
+          "type": "TOOL",
+          "version": "v3-7498379b",
+          "level": "ERROR",
+          "status_message": "400 Bad Request: missing required parameter 'order_id'"
+        },
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "v3-7498379b",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": true,
+      "ok": true
+    },
+    {
+      "case": "hotfix-blocked-T002",
+      "ticket_id": "T002",
+      "trace_id": "8556c9d56f942299776370568fbca9d2",
+      "expected_version": "cand-7498379b",
+      "observations": [
+        {
+          "name": "lookup_order",
+          "type": "TOOL",
+          "version": "cand-7498379b",
+          "level": "ERROR",
+          "status_message": "400 Bad Request: missing required parameter 'order_id'"
+        },
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "cand-7498379b",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": true,
+      "ok": true
+    },
+    {
+      "case": "hotfix-blocked-T025",
+      "ticket_id": "T025",
+      "trace_id": "3ebb0437c09b8b65c82fd0ea1c20b840",
+      "expected_version": "cand-7498379b",
+      "observations": [
+        {
+          "name": "lookup_order",
+          "type": "TOOL",
+          "version": "cand-7498379b",
+          "level": "ERROR",
+          "status_message": "400 Bad Request: missing required parameter 'order_id'"
+        },
+        {
+          "name": "triage",
+          "type": "GENERATION",
+          "version": "cand-7498379b",
+          "level": "DEFAULT",
+          "status_message": ""
+        }
+      ],
+      "delivered": true,
+      "version_matches": true,
+      "output_matches": true,
+      "tool_error_present": true,
+      "ok": true
+    }
+  ],
+  "all_passed": true
+}
