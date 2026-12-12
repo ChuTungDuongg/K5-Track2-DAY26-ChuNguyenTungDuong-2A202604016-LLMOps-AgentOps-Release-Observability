@@ -1,0 +1,11 @@
+name: cp5-diff
+timestamp: 2026-12-12T15:45:14+07:00
+command: python src/run.py diff --a release/bundles/v2.yaml --b release/bundles/v3-hotfix.yaml
+exit_code: 0
+elapsed_seconds: 0.505
+
+v2.yaml sha256:81e51410a523faf0  vs  v3-hotfix.yaml sha256:7498379bc2ee9dbf
+Trường pinned khác nhau: ['tools']
+  tools:
+    - [{"name": "lookup_order", "description": "Tra trạng thái và lịch sử vận chuyển của một đơn hàng.", "parameters": {"order_id": "string"}}]
+    + [{"name": "lookup_order", "description": "Tra trạng thái và lịch sử vận chuyển của một đơn hàng.", "parameters": {"orderId": "string"}}]

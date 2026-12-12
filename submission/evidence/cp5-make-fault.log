@@ -1,0 +1,8 @@
+name: cp5-make-fault
+timestamp: 2026-12-12T15:45:13+07:00
+command: python src/run.py make-fault
+exit_code: 0
+elapsed_seconds: 0.461
+
+Đã tạo release/bundles/v3-hotfix.yaml từ production v2.
+Commit message của đồng nghiệp: "Đồng bộ naming camelCase theo Order API v2"  ->  digest sha256:7498379bc2ee9dbf
