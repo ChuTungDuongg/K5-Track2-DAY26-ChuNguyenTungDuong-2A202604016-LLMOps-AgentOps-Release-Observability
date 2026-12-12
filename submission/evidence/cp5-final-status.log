@@ -1,0 +1,17 @@
+name: cp5-final-status
+timestamp: 2026-12-12T15:46:13+07:00
+command: python src/run.py status
+exit_code: 0
+elapsed_seconds: 0.359
+
+production -> v2 sha256:81e51410a523faf0 (release/bundles/v2.yaml)
+  v1 sha256:417e8368e80dc27a logix-mini release/bundles/v1.yaml | v1 baseline production
+  v2 sha256:81e51410a523faf0 logix-mini release/bundles/v2.yaml | Bổ sung tiêu chí P1/P2/P3, chuyển cấp theo P1 và ví dụ JSON để giảm nhầm priority, escalate. <- production
+  v3 sha256:7498379bc2ee9dbf logix-mini release/bundles/v3-hotfix.yaml | Đồng bộ naming camelCase theo Order API v2
+
+Audit gần nhất:
+  2026-12-12T08:44:35+00:00 rel-b5c51aadac INCONCLUSIVE paused             v2 -> production v1
+  2026-12-12T08:44:44+00:00 rel-39bbd26549 PASS         promoted           v2 -> production v2
+  2026-12-12T08:45:22+00:00 rel-211542992f FAIL         blocked            v3 -> production v2
+  2026-12-12T08:46:04+00:00 rel-2b5392a69b FAIL         override-promoted  v3 -> production v3
+  2026-12-12T08:46:13+00:00 rel-1bf9fd6293 ROLLBACK     rolled-back        v2 -> production v2

@@ -1,0 +1,7 @@
+name: cp5-rollback
+timestamp: 2026-12-12T15:46:11+07:00
+command: python src/run.py rollback --to-version 2 --reason 'Khoi phuc schema order_id sau khi hotfix gay loi lookup_order va regression' --ticket INC-D26-016
+exit_code: 0
+elapsed_seconds: 2.156
+
+Đã rollback: production -> v2 (release rel-1bf9fd6293)

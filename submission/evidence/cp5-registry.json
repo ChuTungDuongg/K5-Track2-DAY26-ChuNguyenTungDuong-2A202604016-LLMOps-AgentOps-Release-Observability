@@ -1,0 +1,65 @@
+{
+  "name": "logix-ops-triage",
+  "versions": [
+    {
+      "version": 1,
+      "digest": "sha256:417e8368e80dc27a",
+      "bundle_path": "release/bundles/v1.yaml",
+      "model": "logix-mini",
+      "commit_message": "v1 baseline production",
+      "created_at": "2026-12-12T08:39:55+00:00",
+      "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:81e51410a523faf0",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Bổ sung tiêu chí P1/P2/P3, chuyển cấp theo P1 và ví dụ JSON để giảm nhầm priority, escalate.",
+      "created_at": "2026-12-12T08:44:35+00:00",
+      "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:7498379bc2ee9dbf",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-12T08:45:22+00:00",
+      "langfuse_version": 3
+    }
+  ],
+  "labels": {
+    "production": 2
+  },
+  "label_history": [
+    {
+      "label": "production",
+      "from": null,
+      "to": 1,
+      "at": "2026-12-12T08:39:55+00:00",
+      "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T08:44:43+00:00",
+      "reason": "rel-39bbd26549: promoted (gate=PASS)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T08:46:04+00:00",
+      "reason": "rel-2b5392a69b: override-promoted (gate=FAIL); emergency-promotion-v1: Dien tap hotfix khan cap theo kich ban CP5, chap nhan rui ro tam thoi va chuan bi rollback (INC-D26-016)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T08:46:12+00:00",
+      "reason": "rollback: Khoi phuc schema order_id sau khi hotfix gay loi lookup_order va regression (INC-D26-016)"
+    }
+  ]
+}

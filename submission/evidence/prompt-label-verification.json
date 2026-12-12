@@ -1,0 +1,8 @@
+{
+  "prompt_name": "logix-ops-triage",
+  "label": "production",
+  "matches_local_registry": true,
+  "local_version": 2,
+  "langfuse_version": 2,
+  "digest": "sha256:81e51410a523faf0"
+}

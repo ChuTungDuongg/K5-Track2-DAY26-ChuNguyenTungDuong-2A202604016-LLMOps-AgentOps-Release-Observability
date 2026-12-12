@@ -1,0 +1,29 @@
+name: logix-ops-triage
+description: Hotfix do đồng nghiệp đẩy lên lúc 23h, nhờ bạn review và phát hành.
+commit_message: Đồng bộ naming camelCase theo Order API v2
+model: logix-mini
+params:
+  temperature: 0.2
+  max_tokens: 256
+prompt: 'Phân loại ticket vận hành LogiX-VN. Chỉ trả JSON hợp lệ gồm category, priority, escalate, summary.
+
+  category: giao_tre là giao quá hẹn, hang_hong là hàng vỡ hoặc hỏng, sai_dia_chi là giao nhầm hay sai địa chỉ,
+
+  hoan_tien là tiền hoàn chưa về, khac là câu hỏi dịch vụ không thuộc các nhóm trên.
+
+  P1: Trễ từ 6 ngày, hàng hỏng giá trị từ 5 triệu đồng, hoặc có đe dọa pháp lý, báo chí cần xử lý khẩn cấp.
+
+  P2: Trễ 2 đến 5 ngày, sai địa chỉ, chậm hoàn tiền, hoặc hàng hỏng giá trị thấp hơn ngưỡng khẩn cấp.
+
+  P3: Hỏi thông tin thông thường hoặc giao trễ 1 ngày, chưa có dấu hiệu sự cố nghiêm trọng.
+
+  escalate là true khi ticket thuộc P1 theo bằng chứng trong nội dung, nếu còn lại thì false.
+
+  Không tự tăng mức ưu tiên chỉ vì khách có nhãn VIP. Nếu cần trạng thái đơn, gọi lookup_order với order_id.
+
+  Ví dụ: giao hàng trễ 7 ngày -> {"category":"giao_tre","priority":"P1","escalate":true,"summary":"Đơn trễ 7 ngày"}.'
+tools:
+- name: lookup_order
+  description: Tra trạng thái và lịch sử vận chuyển của một đơn hàng.
+  parameters:
+    orderId: string

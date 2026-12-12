@@ -1,0 +1,21 @@
+name: cp5-blocked
+timestamp: 2026-12-12T15:45:15+07:00
+command: python src/run.py release --candidate release/bundles/v3-hotfix.yaml
+exit_code: 0
+elapsed_seconds: 7.18
+
+baseline : n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 90.0%, pri 90.0%, esc 85.0%] | json_valid 95.0% | tool_err 0.0% | p95 1130 ms | cost/item $0.000090
+candidate: n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 90.0%, pri 75.0%, esc 85.0%] | json_valid 95.0% | tool_err 100.0% | p95 2150 ms | cost/item $0.000090
+
+GATE (gate-v1): FAIL
+  [OK ] json_valid_rate          0.9500 >= 0.95
+  [X  ] tool_error_rate          1.0000 <= 0.05
+  [X  ] score_drop               0.0500 <= 0.02
+  [X  ] p95_latency_ratio        1.9023 <= 1.3
+  [OK ] cost_ratio               1.0000 <= 2.0
+  - tool_error_rate: 1.0 không đạt <= 0.05.
+  - score_drop: 0.050000000000000044 không đạt <= 0.02.
+  - p95_latency_ratio: 1.9023354564755839 không đạt <= 1.3.
+
+=> BLOCKED | release rel-211542992f | candidate v3 | production hiện tại: v2
+   evidence: {'baseline': 'submission/reports/rel-211542992f-baseline.json', 'candidate': 'submission/reports/rel-211542992f-candidate.json', 'gate': 'submission/reports/rel-211542992f-gate.json'}
