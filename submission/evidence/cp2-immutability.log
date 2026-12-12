@@ -1,0 +1,9 @@
+name: cp2-immutability
+timestamp: 2026-12-12T15:40:59+07:00
+command: python src/run.py eval --label production --no-trace --out submission/reports/immutability-should-not-exist.json
+exit_code: 1
+elapsed_seconds: 0.197
+
+
+STDERR:
+File release/bundles/v1.yaml đã bị sửa sau khi đăng ký: digest sha256:f749318531a3be89 khác sha256:417e8368e80dc27a trong registry. Version là bất biến — hoàn tác thay đổi và tạo bundle mới.
