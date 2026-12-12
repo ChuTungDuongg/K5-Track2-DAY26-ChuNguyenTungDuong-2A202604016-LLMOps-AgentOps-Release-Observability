@@ -1,0 +1,9 @@
+name: cp4-v2-eval
+timestamp: 2026-12-12T15:44:44+07:00
+command: python src/run.py eval --label production --out submission/reports/eval-v2-production.json
+exit_code: 0
+elapsed_seconds: 4.807
+
+v2.yaml [sha256:81e51410a523faf0] dataset ds-952b0bb110
+  n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 90.0%, pri 90.0%, esc 85.0%] | json_valid 95.0% | tool_err 0.0% | p95 1130 ms | cost/item $0.000090
+  report: submission\reports\eval-v2-production.json
