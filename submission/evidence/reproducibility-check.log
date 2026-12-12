@@ -1,0 +1,148 @@
+Day26 read-only verification | 2026-12-12T09:01:39+00:00
+PASS student identity | 2A202604016
+PASS evaluation reports discovered | 14
+PASS gate reports discovered | 6
+PASS all report JSON has recognized CLI schema | 20
+PASS evaluation run IDs are unique
+PASS eval-hotfix-production.json: student-selected ticket IDs | main
+PASS eval-hotfix-production.json: immutable bundle identity
+PASS eval-hotfix-production.json: all metrics replay exactly
+PASS eval-hotfix-production.json: all per-ticket outputs replay exactly | 20 items
+PASS eval-hotfix-production.json: dataset count
+PASS eval-hotfix-production.json: trace IDs recorded
+PASS eval-v1-baseline.json: student-selected ticket IDs | main
+PASS eval-v1-baseline.json: immutable bundle identity
+PASS eval-v1-baseline.json: all metrics replay exactly
+PASS eval-v1-baseline.json: all per-ticket outputs replay exactly | 20 items
+PASS eval-v1-baseline.json: dataset count
+PASS eval-v1-baseline.json: trace IDs recorded
+PASS eval-v1-short.json: student-selected ticket IDs | main
+PASS eval-v1-short.json: immutable bundle identity
+PASS eval-v1-short.json: all metrics replay exactly
+PASS eval-v1-short.json: all per-ticket outputs replay exactly | 10 items
+PASS eval-v1-short.json: dataset count
+PASS eval-v1-short.json: trace IDs recorded
+PASS eval-v1-temp.json: student-selected ticket IDs | main
+PASS eval-v1-temp.json: immutable bundle identity
+PASS eval-v1-temp.json: all metrics replay exactly
+PASS eval-v1-temp.json: all per-ticket outputs replay exactly | 20 items
+PASS eval-v1-temp.json: dataset count
+PASS eval-v1-temp.json: trace IDs recorded
+PASS eval-v2-peak.json: student-selected ticket IDs | peak
+PASS eval-v2-peak.json: immutable bundle identity
+PASS eval-v2-peak.json: all metrics replay exactly
+PASS eval-v2-peak.json: all per-ticket outputs replay exactly | 20 items
+PASS eval-v2-peak.json: dataset count
+PASS eval-v2-peak.json: trace IDs recorded
+PASS eval-v2-production.json: student-selected ticket IDs | main
+PASS eval-v2-production.json: immutable bundle identity
+PASS eval-v2-production.json: all metrics replay exactly
+PASS eval-v2-production.json: all per-ticket outputs replay exactly | 20 items
+PASS eval-v2-production.json: dataset count
+PASS eval-v2-production.json: trace IDs recorded
+PASS rel-211542992f-baseline.json: student-selected ticket IDs | main
+PASS rel-211542992f-baseline.json: immutable bundle identity
+PASS rel-211542992f-baseline.json: all metrics replay exactly
+PASS rel-211542992f-baseline.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-211542992f-baseline.json: dataset count
+PASS rel-211542992f-baseline.json: trace IDs recorded
+PASS rel-211542992f-candidate.json: student-selected ticket IDs | main
+PASS rel-211542992f-candidate.json: immutable bundle identity
+PASS rel-211542992f-candidate.json: all metrics replay exactly
+PASS rel-211542992f-candidate.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-211542992f-candidate.json: dataset count
+PASS rel-211542992f-candidate.json: trace IDs recorded
+PASS rel-2b5392a69b-baseline.json: student-selected ticket IDs | main
+PASS rel-2b5392a69b-baseline.json: immutable bundle identity
+PASS rel-2b5392a69b-baseline.json: all metrics replay exactly
+PASS rel-2b5392a69b-baseline.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-2b5392a69b-baseline.json: dataset count
+PASS rel-2b5392a69b-baseline.json: trace IDs recorded
+PASS rel-2b5392a69b-candidate.json: student-selected ticket IDs | main
+PASS rel-2b5392a69b-candidate.json: immutable bundle identity
+PASS rel-2b5392a69b-candidate.json: all metrics replay exactly
+PASS rel-2b5392a69b-candidate.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-2b5392a69b-candidate.json: dataset count
+PASS rel-2b5392a69b-candidate.json: trace IDs recorded
+PASS rel-39bbd26549-baseline.json: student-selected ticket IDs | main
+PASS rel-39bbd26549-baseline.json: immutable bundle identity
+PASS rel-39bbd26549-baseline.json: all metrics replay exactly
+PASS rel-39bbd26549-baseline.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-39bbd26549-baseline.json: dataset count
+PASS rel-39bbd26549-baseline.json: trace IDs recorded
+PASS rel-39bbd26549-candidate.json: student-selected ticket IDs | main
+PASS rel-39bbd26549-candidate.json: immutable bundle identity
+PASS rel-39bbd26549-candidate.json: all metrics replay exactly
+PASS rel-39bbd26549-candidate.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-39bbd26549-candidate.json: dataset count
+PASS rel-39bbd26549-candidate.json: trace IDs recorded
+PASS rel-b5c51aadac-baseline.json: student-selected ticket IDs | main
+PASS rel-b5c51aadac-baseline.json: immutable bundle identity
+PASS rel-b5c51aadac-baseline.json: all metrics replay exactly
+PASS rel-b5c51aadac-baseline.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-b5c51aadac-baseline.json: dataset count
+PASS rel-b5c51aadac-baseline.json: trace IDs recorded
+PASS rel-b5c51aadac-candidate.json: student-selected ticket IDs | main
+PASS rel-b5c51aadac-candidate.json: immutable bundle identity
+PASS rel-b5c51aadac-candidate.json: all metrics replay exactly
+PASS rel-b5c51aadac-candidate.json: all per-ticket outputs replay exactly | 20 items
+PASS rel-b5c51aadac-candidate.json: dataset count
+PASS rel-b5c51aadac-candidate.json: trace IDs recorded
+PASS gate-short.json: gate replay exactly | INCONCLUSIVE; eval-v1-baseline.json -> eval-v1-short.json
+PASS gate-temp.json: gate replay exactly | FAIL; eval-v1-baseline.json -> eval-v1-temp.json
+PASS rel-211542992f-gate.json: release ID filename
+PASS rel-211542992f-gate.json: gate replay exactly | FAIL; rel-211542992f-baseline.json -> rel-211542992f-candidate.json
+PASS rel-2b5392a69b-gate.json: release ID filename
+PASS rel-2b5392a69b-gate.json: gate replay exactly | FAIL; rel-2b5392a69b-baseline.json -> rel-2b5392a69b-candidate.json
+PASS rel-39bbd26549-gate.json: release ID filename
+PASS rel-39bbd26549-gate.json: gate replay exactly | PASS; rel-39bbd26549-baseline.json -> rel-39bbd26549-candidate.json
+PASS rel-b5c51aadac-gate.json: release ID filename
+PASS rel-b5c51aadac-gate.json: gate replay exactly | INCONCLUSIVE; rel-b5c51aadac-baseline.json -> rel-b5c51aadac-candidate.json
+PASS registry version IDs unique and sequential
+PASS registry digest deduplication
+PASS registry v1: bundle digest/model match
+PASS registry v2: bundle digest/model match
+PASS registry v3: bundle digest/model match
+PASS final production points to stable v2
+PASS five audit actions in required order | paused, promoted, blocked, override-promoted, rolled-back
+PASS audit release IDs unique
+PASS rel-b5c51aadac: complete audit schema
+PASS rel-b5c51aadac: baseline lineage
+PASS rel-b5c51aadac: candidate lineage
+PASS rel-b5c51aadac: production transition | paused
+PASS rel-b5c51aadac: student dataset lineage
+PASS rel-b5c51aadac: audit gate evidence linkage
+PASS rel-b5c51aadac: audit evaluation evidence linkage
+PASS rel-39bbd26549: complete audit schema
+PASS rel-39bbd26549: baseline lineage
+PASS rel-39bbd26549: candidate lineage
+PASS rel-39bbd26549: production transition | promoted
+PASS rel-39bbd26549: student dataset lineage
+PASS rel-39bbd26549: audit gate evidence linkage
+PASS rel-39bbd26549: audit evaluation evidence linkage
+PASS rel-211542992f: complete audit schema
+PASS rel-211542992f: baseline lineage
+PASS rel-211542992f: candidate lineage
+PASS rel-211542992f: production transition | blocked
+PASS rel-211542992f: student dataset lineage
+PASS rel-211542992f: audit gate evidence linkage
+PASS rel-211542992f: audit evaluation evidence linkage
+PASS rel-2b5392a69b: complete audit schema
+PASS rel-2b5392a69b: baseline lineage
+PASS rel-2b5392a69b: candidate lineage
+PASS rel-2b5392a69b: production transition | override-promoted
+PASS rel-2b5392a69b: student dataset lineage
+PASS rel-2b5392a69b: audit gate evidence linkage
+PASS rel-2b5392a69b: audit evaluation evidence linkage
+PASS rel-2b5392a69b: override/rollback reason and ticket
+PASS rel-1bf9fd6293: complete audit schema
+PASS rel-1bf9fd6293: baseline lineage
+PASS rel-1bf9fd6293: candidate lineage
+PASS rel-1bf9fd6293: production transition | rolled-back
+PASS rel-1bf9fd6293: override/rollback reason and ticket
+PASS audit final state matches registry
+PASS fixed source/data/policy/v1/public tests/workflow equal HEAD | 17 files; mismatches=0
+PASS both real secret patterns available for leak scan
+PASS no real Google/Langfuse secret values in deliverable text | 136 files scanned; matches=0
+SUMMARY evaluations=14 gates=6 replayed_items=270 audit_records=5 checks=145 failures=0
+RESULT PASS

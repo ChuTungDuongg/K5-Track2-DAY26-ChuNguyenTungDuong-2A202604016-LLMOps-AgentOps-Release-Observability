@@ -1,0 +1,9 @@
+name: cp5-hotfix-production
+timestamp: 2026-12-12T15:46:05+07:00
+command: python src/run.py eval --label production --out submission/reports/eval-hotfix-production.json
+exit_code: 0
+elapsed_seconds: 5.362
+
+v3-hotfix.yaml [sha256:7498379bc2ee9dbf] dataset ds-952b0bb110
+  n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 90.0%, pri 75.0%, esc 85.0%] | json_valid 95.0% | tool_err 100.0% | p95 2150 ms | cost/item $0.000090
+  report: submission\reports\eval-hotfix-production.json
