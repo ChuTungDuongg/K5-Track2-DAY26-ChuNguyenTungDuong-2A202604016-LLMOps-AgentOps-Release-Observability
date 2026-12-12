@@ -1,0 +1,9 @@
+name: cp3-temp-eval
+timestamp: 2026-12-12T15:43:55+07:00
+command: python src/run.py eval --bundle scratch/v1-temp.yaml --out submission/reports/eval-v1-temp.json
+exit_code: 0
+elapsed_seconds: 4.483
+
+v1-temp.yaml [sha256:1d133cb06a51e266] dataset ds-952b0bb110
+  n=20 (chấm 20, coverage 100.0%) | score 53.3% [cat 70.0%, pri 50.0%, esc 40.0%] | json_valid 95.0% | tool_err 0.0% | p95 1062 ms | cost/item $0.000064
+  report: submission\reports\eval-v1-temp.json

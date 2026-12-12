@@ -1,0 +1,9 @@
+name: cp3-short-gate
+timestamp: 2026-12-12T15:41:03+07:00
+command: python src/run.py gate --baseline submission/reports/eval-v1-baseline.json --candidate submission/reports/eval-v1-short.json --out submission/reports/gate-short.json
+exit_code: 2
+elapsed_seconds: 0.272
+
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate: n=10 < min_samples=15.

@@ -1,0 +1,9 @@
+name: bonus-peak-eval
+timestamp: 2026-12-12T15:46:23+07:00
+command: python src/run.py eval --label production --dataset peak --out submission/reports/eval-v2-peak.json
+exit_code: 0
+elapsed_seconds: 4.487
+
+v2.yaml [sha256:81e51410a523faf0] dataset ds-99d09d6db3
+  n=20 (chấm 20, coverage 100.0%) | score 81.7% [cat 85.0%, pri 80.0%, esc 80.0%] | json_valid 90.0% | tool_err 0.0% | p95 1149 ms | cost/item $0.000090
+  report: submission\reports\eval-v2-peak.json

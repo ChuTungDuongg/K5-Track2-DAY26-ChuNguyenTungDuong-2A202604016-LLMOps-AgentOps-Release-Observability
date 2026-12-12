@@ -1,0 +1,9 @@
+name: cp2-baseline
+timestamp: 2026-12-12T15:40:04+07:00
+command: python src/run.py eval --label production --out submission/reports/eval-v1-baseline.json
+exit_code: 0
+elapsed_seconds: 3.807
+
+v1.yaml [sha256:417e8368e80dc27a] dataset ds-952b0bb110
+  n=20 (chấm 20, coverage 100.0%) | score 65.0% [cat 85.0%, pri 60.0%, esc 50.0%] | json_valid 95.0% | tool_err 0.0% | p95 1062 ms | cost/item $0.000064
+  report: submission\reports\eval-v1-baseline.json

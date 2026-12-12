@@ -1,0 +1,7 @@
+name: cp2-init
+timestamp: 2026-12-12T15:39:54+07:00
+command: python src/run.py init
+exit_code: 0
+elapsed_seconds: 2.024
+
+Đã đăng ký v1 (sha256:417e8368e80dc27a) và gắn nhãn production.
