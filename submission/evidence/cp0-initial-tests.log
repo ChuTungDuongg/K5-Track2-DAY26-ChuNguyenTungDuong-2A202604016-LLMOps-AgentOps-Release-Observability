@@ -1,0 +1,113 @@
+FFFFFFFFF                                                                [100%]
+================================== FAILURES ===================================
+_____________________________ test_digest_format ______________________________
+tests\test_public.py:17: in test_digest_format
+    assert re.fullmatch(r"sha256:[0-9a-f]{16}", compute_digest(BUNDLE))
+                                                ^^^^^^^^^^^^^^^^^^^^^^
+src\lab\bundle.py:29: in compute_digest
+    raise NotImplementedError("TODO CP2: compute_digest")
+E   NotImplementedError: TODO CP2: compute_digest
+________________ test_digest_changes_when_temperature_changes _________________
+tests\test_public.py:23: in test_digest_changes_when_temperature_changes
+    assert compute_digest(other) != compute_digest(BUNDLE)
+           ^^^^^^^^^^^^^^^^^^^^^
+src\lab\bundle.py:29: in compute_digest
+    raise NotImplementedError("TODO CP2: compute_digest")
+E   NotImplementedError: TODO CP2: compute_digest
+_______________________ test_digest_ignores_description _______________________
+tests\test_public.py:27: in test_digest_ignores_description
+    assert compute_digest({**BUNDLE, "description": "mô tả khác"}) == compute_digest(BUNDLE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\lab\bundle.py:29: in compute_digest
+    raise NotImplementedError("TODO CP2: compute_digest")
+E   NotImplementedError: TODO CP2: compute_digest
+_______________________________ test_gate_pass ________________________________
+tests\test_public.py:32: in test_gate_pass
+    g = decide(metrics(), metrics(score=0.85), policy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\lab\gate.py:63: in decide
+    raise NotImplementedError("TODO CP3: decide")
+E   NotImplementedError: TODO CP3: decide
+________________________ test_gate_fail_on_tool_errors ________________________
+tests\test_public.py:38: in test_gate_fail_on_tool_errors
+    g = decide(metrics(), metrics(tool_error_rate=0.25), policy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\lab\gate.py:63: in decide
+    raise NotImplementedError("TODO CP3: decide")
+E   NotImplementedError: TODO CP3: decide
+_________________ test_gate_inconclusive_when_too_few_samples _________________
+tests\test_public.py:44: in test_gate_inconclusive_when_too_few_samples
+    g = decide(metrics(), metrics(n=5), policy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\lab\gate.py:63: in decide
+    raise NotImplementedError("TODO CP3: decide")
+E   NotImplementedError: TODO CP3: decide
+_________________________ test_release_pass_promotes __________________________
+tests\test_public.py:88: in test_release_pass_promotes
+    reg, rec = _run(tmp_path, policy, "PASS")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_public.py:81: in _run
+    rec = decide_and_record(release_id="rel-test", gate_result={"decision": decision}, candidate=FakeBundle(),
+src\lab\release.py:67: in decide_and_record
+    raise NotImplementedError("TODO CP4: decide_and_record")
+E   NotImplementedError: TODO CP4: decide_and_record
+__________________________ test_release_fail_blocks ___________________________
+tests\test_public.py:93: in test_release_fail_blocks
+    reg, rec = _run(tmp_path, policy, "FAIL")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_public.py:81: in _run
+    rec = decide_and_record(release_id="rel-test", gate_result={"decision": decision}, candidate=FakeBundle(),
+src\lab\release.py:67: in decide_and_record
+    raise NotImplementedError("TODO CP4: decide_and_record")
+E   NotImplementedError: TODO CP4: decide_and_record
+____________________ test_release_override_requires_ticket ____________________
+tests\test_public.py:100: in test_release_override_requires_ticket
+    _run(tmp_path, policy, "FAIL", override={"name": "emergency-promotion-v1", "reason": "gấp", "ticket": ""})
+tests\test_public.py:81: in _run
+    rec = decide_and_record(release_id="rel-test", gate_result={"decision": decision}, candidate=FakeBundle(),
+src\lab\release.py:67: in decide_and_record
+    raise NotImplementedError("TODO CP4: decide_and_record")
+E   NotImplementedError: TODO CP4: decide_and_record
+============================== warnings summary ===============================
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\popen-gw3\test_preflight_split_and_condi0
+  <class 'OSError'>: [WinError 1392] The file or directory is corrupted and unreadable: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\\popen-gw3\\test_preflight_split_and_condi0'
+    warnings.warn(
+
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\popen-gw3
+  <class 'OSError'>: [WinError 145] The directory is not empty: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\\popen-gw3'
+    warnings.warn(
+
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\popen-gw5\test_duplicate_race_appends_on1\ledger.jsonl.lock
+  <class 'OSError'>: [WinError 1392] The file or directory is corrupted and unreadable: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\\popen-gw5\\test_duplicate_race_appends_on1\\ledger.jsonl.lock'
+    warnings.warn(
+
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\popen-gw5\test_duplicate_race_appends_on1
+  <class 'OSError'>: [WinError 145] The directory is not empty: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\\popen-gw5\\test_duplicate_race_appends_on1'
+    warnings.warn(
+
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\popen-gw5
+  <class 'OSError'>: [WinError 145] The directory is not empty: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384\\popen-gw5'
+    warnings.warn(
+
+.venv\Lib\site-packages\_pytest\pathlib.py:123
+  C:\Users\Admin\K5-Track2-DAY26-ChuNguyenTungDuong-2A202604016-LLMOps-AgentOps-Release-Observability\.venv\Lib\site-packages\_pytest\pathlib.py:123: PytestWarning: (rm_rf) error removing \\?\C:\Users\Admin\AppData\Local\Temp\pytest-of-Admin\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384
+  <class 'OSError'>: [WinError 145] The directory is not empty: '\\\\?\\C:\\Users\\Admin\\AppData\\Local\\Temp\\pytest-of-Admin\\garbage-f830308c-39e3-441a-abc4-a9a6b53f7384'
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_public.py::test_digest_format - NotImplementedError: TODO C...
+FAILED tests/test_public.py::test_digest_changes_when_temperature_changes - N...
+FAILED tests/test_public.py::test_digest_ignores_description - NotImplemented...
+FAILED tests/test_public.py::test_gate_pass - NotImplementedError: TODO CP3: ...
+FAILED tests/test_public.py::test_gate_fail_on_tool_errors - NotImplementedEr...
+FAILED tests/test_public.py::test_gate_inconclusive_when_too_few_samples - No...
+FAILED tests/test_public.py::test_release_pass_promotes - NotImplementedError...
+FAILED tests/test_public.py::test_release_fail_blocks - NotImplementedError: ...
+FAILED tests/test_public.py::test_release_override_requires_ticket - NotImple...
+9 failed, 6 warnings in 2.83s
